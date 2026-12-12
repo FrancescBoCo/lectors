@@ -62,7 +62,7 @@ nav.top-nav{display:flex;gap:var(--space-2)}
 /* Panell de filtres */
 .filters{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--space-5);padding:var(--space-5);border:1px solid var(--gray-6);border-radius:var(--radius-4);background:var(--gray-2)}
 .f-q{grid-column:span 8;order:1}.f-ordre{grid-column:span 4;order:2}.f-mecr{grid-column:span 5;order:3}.f-etapa{grid-column:span 4;order:4}.f-reset{grid-column:span 3;align-self:end;order:5}
-.f-genere{grid-column:1/-1;order:6}.f-valor{grid-column:1/-1;order:7}
+.f-lletra{grid-column:span 5;order:6}.f-tipus{grid-column:span 7;order:6}.f-genere{grid-column:1/-1;order:7}.f-valor{grid-column:1/-1;order:8}
 @media (max-width:860px){.filters>*{grid-column:1/-1!important}}
 .field{display:flex;flex-direction:column;gap:var(--space-2)}
 .label{font-size:var(--font-size-2);font-weight:600;color:var(--gray-12);display:flex;align-items:center;justify-content:space-between}
@@ -74,6 +74,7 @@ input[type=search]:focus,select:focus{outline:2px solid var(--accent-8);outline-
 .chips{display:flex;flex-wrap:wrap;gap:var(--space-2)}
 .chip{height:40px;min-width:48px;padding:0 var(--space-3);border-radius:var(--radius-3);border:1px solid var(--gray-7);background:var(--color-panel-solid);color:var(--gray-11);font:inherit;font-size:var(--font-size-2);font-weight:500;cursor:pointer}
 .chip:hover{background:var(--gray-3)}
+.chip:disabled{opacity:.5;cursor:not-allowed;background:var(--gray-2)}
 .chip[aria-pressed=true]{background:var(--accent-9);border-color:var(--accent-9);color:var(--accent-contrast)}
 .chips-sm .chip{height:32px;min-width:0;padding:0 var(--space-2);font-size:var(--font-size-1)}
 .hint{font-size:var(--font-size-1);line-height:var(--line-height-1);color:var(--gray-11);margin:0}
@@ -185,6 +186,16 @@ footer p{margin:0 0 var(--space-2)}
       <div class="field f-etapa" role="group" aria-labelledby="lbl-etapa">
         <span class="label" id="lbl-etapa">Etapa</span>
         <div class="chips" id="f-etapa"></div>
+      </div>
+
+      <div class="field f-lletra" role="group" aria-labelledby="lbl-lletra">
+        <span class="label" id="lbl-lletra">Tipus de lletra</span>
+        <div class="chips chips-sm" id="f-lletra"></div>
+      </div>
+
+      <div class="field f-tipus" role="group" aria-labelledby="lbl-tipus">
+        <span class="label" id="lbl-tipus">Tipus de llibre</span>
+        <div class="chips chips-sm" id="f-tipus"></div>
       </div>
 
       <div class="field f-genere" role="group" aria-labelledby="lbl-genere">
@@ -309,7 +320,7 @@ footer p{margin:0 0 var(--space-2)}
   const ETAPES = ["Primària","ESO","Batxillerat"];
   const llibres = (window.LLIBRES||[]).slice();
   const reculls = window.RECULLS||{};
-  const st = {q:"", mecr:new Set(), etapa:new Set(), genere:new Set(), valor:new Set(), ordre:"lectura"};
+  const st = {q:"", mecr:new Set(), etapa:new Set(), lletra:new Set(), tipus:new Set(), genere:new Set(), valor:new Set(), ordre:"lectura"};
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
@@ -335,6 +346,11 @@ footer p{margin:0 0 var(--space-2)}
   }
   NIVELLS.forEach(n=>chip($("#f-mecr"), n.codi, n.codi, st.mecr));
   ETAPES.forEach(e=>chip($("#f-etapa"), e, e, st.etapa));
+  const LLETRES = ["Lletra lligada","Lletra de pal","Lletra d'impremta"];
+  const TIPUS = ["Conte il·lustrat","Llibre il·lustrat","Recull de contes","Novel·la","Còmic","Novel·la gràfica","Col·lecció de llibres"];
+  const chipsAmbRecompte = (cont, vals, camp, set) => vals.forEach(v=>{ const n=llibres.filter(l=>(l[camp]||[]).includes(v)).length; const b=chip(cont, v, v+" ("+n+")", set); if(!n){ b.disabled=true; b.title="Encara no hi ha cap llibre d'aquest tipus"; } });
+  chipsAmbRecompte($("#f-lletra"), LLETRES, "lletra", st.lletra);
+  chipsAmbRecompte($("#f-tipus"), TIPUS, "tipus", st.tipus);
   [...new Set(llibres.flatMap(l=>l.generes))].sort((a,b)=>a.localeCompare(b,"ca")).forEach(g=>{
     chip($("#f-genere"), g, g, st.genere);
   });
@@ -344,7 +360,7 @@ footer p{margin:0 0 var(--space-2)}
   $("#q").addEventListener("input",e=>{st.q=e.target.value;render();});
   $("#f-ordre").addEventListener("change",e=>{st.ordre=e.target.value;render();});
   $("#reset").addEventListener("click",()=>{
-    st.q="";st.ordre="lectura";[st.mecr,st.etapa,st.genere,st.valor].forEach(x=>x.clear());
+    st.q="";st.ordre="lectura";[st.mecr,st.etapa,st.lletra,st.tipus,st.genere,st.valor].forEach(x=>x.clear());
     $("#q").value="";$("#f-ordre").value="lectura";
     document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed","false"));
     render();
@@ -356,9 +372,11 @@ footer p{margin:0 0 var(--space-2)}
     let r = llibres.filter(l =>
       (!st.mecr.size || st.mecr.has(l.mecr)) &&
       (!st.etapa.size || l.etapes.some(e=>st.etapa.has(e))) &&
+      (!st.lletra.size || (l.lletra||[]).some(f=>st.lletra.has(f))) &&
+      (!st.tipus.size || (l.tipus||[]).some(f=>st.tipus.has(f))) &&
       (!st.genere.size || l.generes.some(g=>st.genere.has(g))) &&
       (!st.valor.size || (l.valors||[]).some(v=>st.valor.has(v))) &&
-      (!q || norm([l.titol,l.autor,l.generes.join(" "),(l.valors||[]).join(" "),l.alumne,l.mestre].join(" ")).includes(q))
+      (!q || norm([l.titol,l.autor,(l.original||{}).titol||"",(l.traduccio||{}).traductor||"",l.generes.join(" "),(l.valors||[]).join(" "),l.alumne,l.mestre].join(" ")).includes(q))
     );
     const cmp = {
       lectura:(a,b)=>(rank(a.mecr)-rank(b.mecr))||(a.ordreLectura-b.ordreLectura),
@@ -382,6 +400,7 @@ footer p{margin:0 0 var(--space-2)}
         <div class="badges">
           <span class="badge badge-accent">${esc(l.mecr)}</span>
           ${l.etapes.map(e=>`<span class="badge badge-soft">${esc(e)}</span>`).join("")}
+          ${l.serie?`<span class="badge">Col·lecció de llibres</span>`:""}
         </div>
         <div>
           <h3>${esc(l.titol)}</h3>
@@ -426,6 +445,12 @@ footer p{margin:0 0 var(--space-2)}
     const rc = reculls[l.recull];
     $("#b-facts").innerHTML =
       `<dt>Curs orientatiu</dt><dd>${esc(l.curs)}</dd>`+
+      ((l.lletra||[]).length ? `<dt>Tipus de lletra</dt><dd>${l.lletra.map(esc).join(" · ")}</dd>` : "")+
+      ((l.tipus||[]).length ? `<dt>Tipus de llibre</dt><dd>${l.tipus.map(esc).join(" · ")}</dd>` : "")+
+      (l.serie ? `<dt>Col·lecció</dt><dd>${esc(l.serie)}</dd>` : "")+
+      (l.edicio ? `<dt>Edició</dt><dd><em>${esc(l.edicio.titol)}</em>, ${esc(l.edicio.editorial)}, ${esc(l.edicio.any)}${l.edicio.detalls?`. ${esc(l.edicio.detalls)}`:""}</dd>` : "")+
+      (l.original ? `<dt>Títol original</dt><dd><em>${esc(l.original.titol)}</em> (${esc(l.original.llengua)})</dd>` : `<dt>Llengua original</dt><dd>català</dd>`)+
+      (l.original ? `<dt>Edició en català</dt><dd>${l.traduccio ? `<em>${esc(l.traduccio.titol)}</em>, ${esc(l.traduccio.editorial)}, ${esc(l.traduccio.any)}${l.traduccio.traductor?`. Traducció de ${esc(l.traduccio.traductor)}`:""}${l.traduccio.des && l.traduccio.des!==l.original.llengua?` (traduïda ${/^[aeiouàèéíòóú]/i.test(l.traduccio.des)?"de l'":"del "}${esc(l.traduccio.des)})`:""}` : "No trobada"}${l.notaTraduccio?`<br><span class="hint">${esc(l.notaTraduccio)}</span>`:""}</dd>` : "")+
       `<dt>Itinerari</dt><dd>${esc(l.ordreLectura)} de ${llibres.filter(x=>x.recull===l.recull).length}</dd>`+
       (rc?`<dt>Recull</dt><dd>${rc.url?`<a href="${esc(rc.url)}" target="_blank" rel="noopener"><em>${esc(rc.nom)}</em></a>, ${esc(rc.autor)}`:`<em>${esc(rc.nom)}</em>`}</dd>`:"");
     selTab("alumne");
