@@ -8,6 +8,7 @@ Cada llibre té un nivell lector orientatiu (MECR), etapa i curs, gèneres, valo
 
 - `index.html`: la web (un sol fitxer, sense dependències, amb el sistema de disseny Radix Themes replicat en CSS).
 - `llibres.js`: la base de dades. Per afegir un llibre, copia un bloc `{ ... }` i omple'n els camps (n'hi ha l'explicació a l'inici del fitxer).
+- `favicon.svg` i `apple-touch-icon.png`: icones de la web amb el logotip.
 - `portades/`: portades pròpies, amb el nom `<id>.jpg` (p. ex. `illa-tresor.jpg`). Tenen prioritat sobre les d'internet.
 
 ## Reculls
