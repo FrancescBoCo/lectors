@@ -325,7 +325,7 @@ window.LLIBRES = [
   mestre: "Novel·la humorística amb una veu narrativa molt marcada i propera a l'oral. Mostra una família de barri treballadora amb tendresa. Permet treballar el registre col·loquial, l'humor i la caracterització. La traducció catalana manté el to; convé comentar les referències locals."
 },
 {
-  id: "rondalles-mallorquines", tipus: ["Còmic"], valors: ["Enginy", "Justícia", "Bondat"], titol: "Rondalles mallorquines", autor: "Antoni M. Alcover", any: 1896,
+  id: "rondalles-mallorquines", lletra: ["Lletra d'impremta"], tipus: ["Còmic"], valors: ["Enginy", "Justícia", "Bondat"], titol: "Rondalles mallorquines", autor: "Antoni M. Alcover", any: 1896,
   ordreLectura: 4, mecr: "A1", etapes: ["Primària"], curs: "3r – 5è de primària",
   generes: ["Contes", "Fantasia"], recull: "lectors",
   alumne: "Gegants, princeses, dimonis, pastors espavilats i animals que parlen. Són contes que la gent de Mallorca s'explicava al voltant del foc fa molts anys, i encara funcionen: n'hi ha de por, de riure i de màgia. Pots llegir-ne un cada dia.",
