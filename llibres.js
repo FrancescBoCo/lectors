@@ -325,14 +325,14 @@ window.LLIBRES = [
   mestre: "Novel·la humorística amb una veu narrativa molt marcada i propera a l'oral. Mostra una família de barri treballadora amb tendresa. Permet treballar el registre col·loquial, l'humor i la caracterització. La traducció catalana manté el to; convé comentar les referències locals."
 },
 {
-  id: "rondalles-mallorquines", lletra: ["Lletra d'impremta"], tipus: ["Còmic"], valors: ["Enginy", "Justícia", "Bondat"], titol: "Rondalles mallorquines", autor: "Antoni M. Alcover", any: 1896,
+  id: "rondalles-mallorquines", tipus: ["Còmic"], valors: ["Enginy", "Justícia", "Bondat"], titol: "Rondalles mallorquines", autor: "Antoni M. Alcover", any: 1896,
   ordreLectura: 4, mecr: "A1", etapes: ["Primària"], curs: "3r – 5è de primària",
   generes: ["Contes", "Fantasia"], recull: "lectors",
   alumne: "Gegants, princeses, dimonis, pastors espavilats i animals que parlen. Són contes que la gent de Mallorca s'explicava al voltant del foc fa molts anys, i encara funcionen: n'hi ha de por, de riure i de màgia. Pots llegir-ne un cada dia.",
   mestre: "Recull de la tradició oral catalana; convé triar una edició adaptada per a infants, perquè l'original té molts dialectalismes. Ideal per a lectura en veu alta, per treballar l'estructura del conte popular (fórmules, repeticions, proves) i per connectar amb la cultura pròpia i la variació dialectal."
 },
 {
-  id: "massagran", lletra: ["Lletra d'impremta"], tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788411/978841158044.gif", valors: ["Valentia", "Enginy", "Amistat"], titol: "Les aventures d'en Massagran", autor: "Josep M. Folch i Torres", any: 1910,
+  id: "massagran", serie: "Llibres d'en Massagran", lletra: ["Lletra d'impremta"], tipus: ["Llibre il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788411/978841158044.gif", valors: ["Valentia", "Enginy", "Amistat"], titol: "Les aventures d'en Massagran", autor: "Josep M. Folch i Torres", any: 1910,
   ordreLectura: 5, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
   generes: ["Aventures", "Humor"], recull: "lectors",
   alumne: "En Massagran és un noi de Barcelona que, sense voler-ho, acaba enmig de l'oceà i després en una illa plena de perills. Amb molta sort i una mica d'enginy, se'n surt de tot i fins i tot es converteix en rei! Un clàssic d'aventures catalanes que també existeix en còmic.",
@@ -480,13 +480,14 @@ window.LLIBRES = [
 },
 
 {
-  id: "serafina-aniversari", tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841278217.gif", valors: ["Amistat", "Pertinença"], titol: "Serafina. L'aniversari", autor: "Albertine", any: 2024,
+  id: "serafina-aniversari", serie: "Llibres de la Serafina", tipus: ["Llibre il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841227045.gif", valors: ["Amistat", "Pertinença"], titol: "Serafina. L'aniversari", autor: "Albertine", any: 2021,
   original: {"llengua": "francès"},
-  traduccio: {"titol": "Serafina. L'aniversari", "editorial": "Libros del Zorro Rojo", "any": 2024},
+  traduccio: {"titol": "Serafina. L'aniversari", "editorial": "Libros del Zorro Rojo", "any": 2021},
+  notaTraduccio: "Llibre sense text.",
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
-  generes: ["Vida quotidiana"],
-  alumne: "La Serafina torna a l'escola, es retroba amb els amics i en coneix de nous. Classe, pati, gimnàstica... Passa el dia amb ella i busca tots els detalls dels dibuixos.",
-  mestre: "Llibre d'imatges per observar i explicar. Ajuda a posar paraules a les rutines escolars i a compartir com viu cadascú els primers dies de curs."
+  generes: ["Vida quotidiana", "Sense paraules"],
+  alumne: "Avui la Serafina fa anys! Els amics omplen la casa i cal preparar-ho tot: jocs, pastís, decoració i regals. Segueix la festa del matí al vespre i busca els mil detalls dels dibuixos.",
+  mestre: "Llibre d'imatges sense text, de gran format, per observar i explicar en veu alta. Serveix per ordenar els moments d'un dia, ampliar el vocabulari de la festa i inventar què diu cada personatge."
 },
 {
   id: "borda-george", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841220568.gif", valors: ["Identitat", "Enginy"], titol: "Borda, George!", autor: "Jules Feiffer", any: 1999,
@@ -525,7 +526,7 @@ window.LLIBRES = [
   mestre: "Text rimat i breu sobre la necessitat de tenir una llar. Relaciona animals, materials i hàbitats, i convida a escriure versos amb la mateixa estructura."
 },
 {
-  id: "amb-mans-pasta", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139920535.gif", valors: ["Imaginació", "Curiositat"], titol: "Amb les mans a la pasta", autor: "Shinsuke Yoshitake", any: 2026,
+  id: "amb-mans-pasta", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139920535.gif", valors: ["Imaginació", "Curiositat"], titol: "Amb les mans a la pasta", autor: "Shinsuke Yoshitake", any: 2026,
   original: {"llengua": "japonès"},
   traduccio: {"titol": "Amb les mans a la pasta", "editorial": "Libros del Zorro Rojo", "any": 2026},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -561,7 +562,7 @@ window.LLIBRES = [
   mestre: "Relat sense paraules amb un gir emocional molt clar. Demaneu als alumnes que hi posin veu o que n'escriguin el text pàgina a pàgina."
 },
 {
-  id: "festa-dels-animals", tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841038704.gif", valors: ["Curiositat", "Respecte a la diferència"], titol: "La festa dels animals", autor: "Marcos Farina", any: 2025,
+  id: "festa-dels-animals", lletra: ["Lletra d'impremta"], tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841038704.gif", valors: ["Curiositat", "Respecte a la diferència"], titol: "La festa dels animals", autor: "Marcos Farina", any: 2025,
   original: {"llengua": "anglès"},
   traduccio: {"titol": "La festa dels animals", "editorial": "Kalandraka", "any": 2025, "traductor": "Maria Lucchetti"},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -570,7 +571,7 @@ window.LLIBRES = [
   mestre: "Llibre de cartró per treballar els contraris i els adjectius. També serveix per dir que en un mateix grup hi caben maneres de ser molt diferents."
 },
 {
-  id: "juguem-neu", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897261.gif", valors: ["Amistat", "Cura"], titol: "Juguem a la neu", autor: "Verónica Fabregat", any: 2024,
+  id: "juguem-neu", serie: "Els set amics", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897261.gif", valors: ["Amistat", "Cura"], titol: "Juguem a la neu", autor: "Verónica Fabregat", any: 2024,
   original: {},
   edicio: {"titol": "Juguem a la neu", "editorial": "Akiara Books", "any": 2024, "detalls": "Llibre sense text"},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -606,7 +607,7 @@ window.LLIBRES = [
   mestre: "Llibre interactiu que converteix el lector en personatge. Practica la comprensió d'instruccions breus i els verbs d'acció."
 },
 {
-  id: "lloc-perfecte", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841278210.gif", valors: ["Respecte per la natura", "Pertinença"], titol: "Un lloc perfecte", autor: "Lucy Cousins", any: 2022,
+  id: "lloc-perfecte", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841278210.gif", valors: ["Respecte per la natura", "Pertinença"], titol: "Un lloc perfecte", autor: "Lucy Cousins", any: 2022,
   original: {"titol": "A Good Place", "llengua": "anglès"},
   traduccio: {"titol": "Un lloc perfecte", "editorial": "Libros del Zorro Rojo", "any": 2024, "traductor": "Andrea Bescós"},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -624,7 +625,7 @@ window.LLIBRES = [
   mestre: "Malentès visual que divertirà els més petits: el lector endevina abans que els personatges. Ideal per treballar punts de vista i parts del cos."
 },
 {
-  id: "manteta", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614748.gif", valors: ["Amistat", "Imaginació"], titol: "Manteta", autor: "Ben Clanton", any: 2022,
+  id: "manteta", lletra: ["Lletra de pal"], tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614748.gif", valors: ["Amistat", "Imaginació"], titol: "Manteta", autor: "Ben Clanton", any: 2022,
   original: {"titol": "Blankie", "llengua": "anglès"},
   traduccio: {"titol": "Manteta", "editorial": "Joventut", "any": 2022, "traductor": "Amanda Berrocal Bradbury"},
   serie: "Llibres d'en Narval i la Medusa", ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -660,7 +661,7 @@ window.LLIBRES = [
   mestre: "Llibre de cartró sobre la fase del «no». Dona peu a parlar del mal humor i de quan és adequat acceptar o rebutjar una proposta."
 },
 {
-  id: "litus-bon-dia", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841830460.gif", valors: ["Família", "Enginy"], titol: "En Litus. Bon dia!", autor: "Rotraut Susanne Berner", any: 2022,
+  id: "litus-bon-dia", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841830460.gif", valors: ["Família", "Enginy"], titol: "En Litus. Bon dia!", autor: "Rotraut Susanne Berner", any: 2022,
   original: {"llengua": "alemany"},
   traduccio: {"titol": "En Litus. Bon dia!", "editorial": "Flamboyant", "any": 2022, "traductor": "Anna Soler Horta"},
   serie: "Llibres d'en Litus", ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -678,7 +679,7 @@ window.LLIBRES = [
   mestre: "Llibre de fotografies en cartró per ampliar vocabulari meteorològic. Es pot fer servir al costat del calendari del temps de l'aula."
 },
 {
-  id: "platja", tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841883044.gif", valors: ["Curiositat", "Família"], titol: "La platja", autor: "Ximo Abadia", any: 2022,
+  id: "platja", lletra: ["Lletra d'impremta"], tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841883044.gif", valors: ["Curiositat", "Família"], titol: "La platja", autor: "Ximo Abadia", any: 2022,
   original: {},
   traduccio: {"titol": "La platja", "editorial": "Zahorí de Ideas", "any": 2022},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -714,7 +715,7 @@ window.LLIBRES = [
   mestre: "Conte rítmic amb onomatopeies i estructura acumulativa. Molt adequat per dramatitzar i per reconèixer sons i mides."
 },
 {
-  id: "anem-platja", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791388/979138822301.gif", valors: ["Amistat", "Cura"], titol: "Anem a la platja", autor: "Verónica Fabregat", any: 2026,
+  id: "anem-platja", serie: "Els set amics", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791388/979138822301.gif", valors: ["Amistat", "Cura"], titol: "Anem a la platja", autor: "Verónica Fabregat", any: 2026,
   original: {},
   edicio: {"titol": "Anem a la platja", "editorial": "Akiara Books", "any": 2026, "detalls": "Llibre sense text"},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -723,7 +724,7 @@ window.LLIBRES = [
   mestre: "Sense paraules i amb moltes accions simultànies. La colla que cal comptar a cada pàgina dona un motiu per tornar enrere i observar."
 },
 {
-  id: "hora-conte", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614892.gif", valors: ["Amistat", "Convivència"], titol: "L'hora del conte", autor: "Susanne Strasser", any: 2024,
+  id: "hora-conte", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614892.gif", valors: ["Amistat", "Convivència"], titol: "L'hora del conte", autor: "Susanne Strasser", any: 2024,
   original: {"llengua": "alemany"},
   traduccio: {"titol": "L'hora del conte", "editorial": "Joventut", "any": 2024, "traductor": "Clara Jubete"},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -741,7 +742,7 @@ window.LLIBRES = [
   mestre: "Inventari visual que ensenya a classificar segons criteris sorprenents. Ideal per fer noves agrupacions amb objectes de l'aula."
 },
 {
-  id: "cinc-ratolins", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841855893.gif", valors: ["Valentia", "Amistat"], titol: "Cinc ratolins", autor: "Maria Girón", any: 2024,
+  id: "cinc-ratolins", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841855893.gif", valors: ["Valentia", "Amistat"], titol: "Cinc ratolins", autor: "Maria Girón", any: 2024,
   original: {},
   traduccio: {"titol": "Cinc ratolins", "editorial": "Kalandraka", "any": 2024},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -750,7 +751,7 @@ window.LLIBRES = [
   mestre: "Recupera el ritme i les estructures de la tradició oral: compte enrere, repetició i triomf del petit. Molt bo per explicar sense llibre."
 },
 {
-  id: "espereu-me", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841278212.gif", valors: ["Amistat", "Convivència"], titol: "Espereu-me!", autor: "Dorothée de Monfreid", any: 2024,
+  id: "espereu-me", lletra: ["Lletra de pal"], tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841278212.gif", valors: ["Amistat", "Convivència"], titol: "Espereu-me!", autor: "Dorothée de Monfreid", any: 2024,
   original: {"llengua": "francès"},
   traduccio: {"titol": "Espereu-me!", "editorial": "Libros del Zorro Rojo", "any": 2024, "traductor": "Raquel Solà"},
   serie: "Els Gossets", ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -777,7 +778,7 @@ window.LLIBRES = [
   mestre: "Llibre de cartró amb ritme ràpid i sorpresa final. Bo per repetir en grup i treballar els sons i els oficis."
 },
 {
-  id: "xxxt-onomatopeies-cada-dia", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882151.gif", valors: ["Curiositat", "Imaginació"], titol: "Xxxt! Les onomatopeies de cada dia", autor: "Fred Paronuzzi i Mariana Ruiz Johnson", any: 2023,
+  id: "xxxt-onomatopeies-cada-dia", lletra: ["Lletra de pal"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882151.gif", valors: ["Curiositat", "Imaginació"], titol: "Xxxt! Les onomatopeies de cada dia", autor: "Fred Paronuzzi i Mariana Ruiz Johnson", any: 2023,
   original: {},
   traduccio: {"titol": "Xxxt! Les onomatopeies de cada dia", "editorial": "Takatuka", "any": 2023, "traductor": "Txell Freixinet"},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -786,7 +787,7 @@ window.LLIBRES = [
   mestre: "Quasi sense paraules, està construït amb onomatopeies. Serveix per fer un mapa sonor de l'escola i jugar amb la correspondència entre so i lletra."
 },
 {
-  id: "mare-pingui-es-millor", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841925364.gif", valors: ["Família", "Valentia"], titol: "La Mare Pingüí és la millor", autor: "Chris Haughton", any: 2022,
+  id: "mare-pingui-es-millor", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841925364.gif", valors: ["Família", "Valentia"], titol: "La Mare Pingüí és la millor", autor: "Chris Haughton", any: 2022,
   original: {"titol": "Well Done, Mummy Penguin", "llengua": "anglès"},
   traduccio: {"titol": "La Mare Pingüí és la millor", "editorial": "NubeOcho", "any": 2023},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -804,7 +805,7 @@ window.LLIBRES = [
   mestre: "Obra històrica de la il·lustració catalana, amb un text mínim i poètic sobre la cooperació i el respecte. Va bé per llegir sobretot les imatges."
 },
 {
-  id: "cesc-alabert", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788466/978846615391.gif", valors: ["Amistat", "Compassió"], titol: "Cesc i Alabert", autor: "Chris Naylor-Ballesteros", any: 2022,
+  id: "cesc-alabert", serie: "Cesc i Alabert", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788466/978846615391.gif", valors: ["Amistat", "Compassió"], titol: "Cesc i Alabert", autor: "Chris Naylor-Ballesteros", any: 2022,
   original: {"titol": "Frank and Bert", "llengua": "anglès"},
   traduccio: {"titol": "Cesc i Alabert", "editorial": "Cruïlla", "any": 2023, "traductor": "Maria Bertran Beascoa"},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -822,7 +823,7 @@ window.LLIBRES = [
   mestre: "Llibre per llegir i jugar: comptar, buscar i memoritzar. També permet parlar de qui es preocupa molt per no espantar els altres."
 },
 {
-  id: "atacama-on-van-viscatxes", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841755589.gif", valors: ["Convivència", "Curiositat"], titol: "Atacama. On van les viscatxes?", autor: "Pato Mena", any: 2023,
+  id: "atacama-on-van-viscatxes", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841755589.gif", valors: ["Convivència", "Curiositat"], titol: "Atacama. On van les viscatxes?", autor: "Pato Mena", any: 2023,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Atacama. On van les viscatxes?", "editorial": "A buen paso", "any": 2023, "traductor": "Clara Jubete"},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -831,7 +832,7 @@ window.LLIBRES = [
   mestre: "Dona a conèixer un animal i un paisatge poc habituals. El joc de senyals es pot traslladar al pati com a codi secret de grup."
 },
 {
-  id: "poble", tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841988944.gif", valors: ["Família", "Respecte per la natura"], titol: "El poble", autor: "Ximo Abadia", any: 2024,
+  id: "poble", lletra: ["Lletra d'impremta"], tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841988944.gif", valors: ["Família", "Respecte per la natura"], titol: "El poble", autor: "Ximo Abadia", any: 2024,
   original: {},
   traduccio: {"titol": "El poble", "editorial": "Zahorí de Ideas", "any": 2024},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -840,7 +841,7 @@ window.LLIBRES = [
   mestre: "Primeres lectures al voltant de les estacions i la vida rural. Bon recurs per comparar poble i ciutat."
 },
 {
-  id: "bim-bam-bum", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841038702.gif", valors: ["Amistat", "Alegria"], titol: "Bim Bam Bum", autor: "Maria Girón", any: 2024,
+  id: "bim-bam-bum", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841038702.gif", valors: ["Amistat", "Alegria"], titol: "Bim Bam Bum", autor: "Maria Girón", any: 2024,
   original: {},
   traduccio: {"titol": "Bim Bam Bum", "editorial": "Kalandraka", "any": 2024},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -858,7 +859,7 @@ window.LLIBRES = [
   mestre: "Text amb cadència poètica sobre el canvi d'estació. Ajuda a anomenar hàbitats i cries, i fa parella amb les lectures de la tardor i l'hivern."
 },
 {
-  id: "nomes-per-dia", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257052.gif", valors: ["Identitat", "Imaginació"], titol: "Només per un dia", autor: "Laura Leuck i Marc Boutavant", any: 2023,
+  id: "nomes-per-dia", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257052.gif", valors: ["Identitat", "Imaginació"], titol: "Només per un dia", autor: "Laura Leuck i Marc Boutavant", any: 2023,
   original: {"llengua": "anglès"},
   traduccio: {"titol": "Només per un dia", "editorial": "Libros del Zorro Rojo", "any": 2023},
   ordreLectura: 0, mecr: "A1", etapes: ["Primària"], curs: "1r – 2n de primària",
@@ -905,7 +906,7 @@ window.LLIBRES = [
   mestre: "Clàssic japonès sense paraules que educa la mirada. Va bé per treballar vocabulari d'animals, per fer torns de paraula i per incloure alumnes que encara no llegeixen o que acaben d'arribar."
 },
 {
-  id: "potser", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841813377.gif", valors: ["Sentit crític", "Valentia"], titol: "Potser", autor: "Chris Haughton", any: 2021,
+  id: "potser", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841813377.gif", valors: ["Sentit crític", "Valentia"], titol: "Potser", autor: "Chris Haughton", any: 2021,
   original: {"titol": "Maybe...", "llengua": "anglès"},
   traduccio: {"titol": "Potser", "editorial": "NubeOcho", "any": 2021},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -914,7 +915,7 @@ window.LLIBRES = [
   mestre: "La tensió surt del contrast entre el que diuen els micos i el que mostra la imatge. Bona base per parlar de la temptació, del risc i de com ens enganyem a nosaltres mateixos."
 },
 {
-  id: "mots-pintats", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841227042.gif", valors: ["Imaginació", "Coneixement"], titol: "Mots pintats", autor: "Emmanuel Lecaye i Marc Majewski", any: 2021,
+  id: "mots-pintats", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841227042.gif", valors: ["Imaginació", "Coneixement"], titol: "Mots pintats", autor: "Emmanuel Lecaye i Marc Majewski", any: 2021,
   original: {"llengua": "francès"},
   traduccio: {"titol": "Mots pintats", "editorial": "Libros del Zorro Rojo", "any": 2021, "traductor": "Lucía Franco de Paz"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -932,7 +933,7 @@ window.LLIBRES = [
   mestre: "El lector sap més que els personatges, i això crea una espera agradable. Útil per acollir alumnes nous i per comparar què veu cada protagonista."
 },
 {
-  id: "balla", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001662.gif", valors: ["Respecte per la natura", "Convivència"], titol: "Balla", autor: "Pato Mena", any: 2026,
+  id: "balla", lletra: ["Lletra de pal"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001662.gif", valors: ["Respecte per la natura", "Convivència"], titol: "Balla", autor: "Pato Mena", any: 2026,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Balla", "editorial": "A buen paso", "any": 2026, "traductor": "Iolanda Marrasé"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -950,7 +951,7 @@ window.LLIBRES = [
   mestre: "Llibre objecte amb forma de casa i pàgines encunyades. La gràcia és en el que el text calla, i per això és bo per treballar inferències."
 },
 {
-  id: "festa-grill", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139903683.gif", valors: ["Amistat", "Convivència"], titol: "La festa d'en Grill", autor: "Rodrigo Mattioli i Joan Negrescolor", any: 2025,
+  id: "festa-grill", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139903683.gif", valors: ["Amistat", "Convivència"], titol: "La festa d'en Grill", autor: "Rodrigo Mattioli i Joan Negrescolor", any: 2025,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "La festa d'en Grill", "editorial": "Ekaré", "any": 2025, "traductor": "Teresa Duran"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -968,7 +969,7 @@ window.LLIBRES = [
   mestre: "Aborda amb humor les expectatives familiars i el dret a ser diferent. Bon punt de partida per parlar de què agrada fer a cadascú."
 },
 {
-  id: "quan-vaig-perdre-cap", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882165.gif", valors: ["Imaginació", "Identitat"], titol: "Quan vaig perdre el cap", autor: "Matilde Tacchini i Mercè Galí", any: 2023,
+  id: "quan-vaig-perdre-cap", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882165.gif", valors: ["Imaginació", "Identitat"], titol: "Quan vaig perdre el cap", autor: "Matilde Tacchini i Mercè Galí", any: 2023,
   original: {"llengua": "italià"},
   traduccio: {"titol": "Quan vaig perdre el cap", "editorial": "Takatuka", "any": 2023, "traductor": "Gustau Raluy"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -986,7 +987,7 @@ window.LLIBRES = [
   mestre: "Relat absurd que resol un desastre amb inventiva. Es pot llegir fent parades per anticipar solucions i continuar-lo amb la invenció d'altres híbrids."
 },
 {
-  id: "tarda-gripau", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841855889.gif", valors: ["Enginy", "Sentit crític"], titol: "Tarda de gripau", autor: "Maite Mutuberria", any: 2024,
+  id: "tarda-gripau", lletra: ["Lletra de pal"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841855889.gif", valors: ["Enginy", "Sentit crític"], titol: "Tarda de gripau", autor: "Maite Mutuberria", any: 2024,
   original: {},
   traduccio: {"titol": "Tarda de gripau", "editorial": "Kalandraka", "any": 2024, "traductor": "Tina Vallès"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1040,7 +1041,7 @@ window.LLIBRES = [
   mestre: "Planteja per a què serveixen les normes i com es poden revisar. Ideal per elaborar o renovar els acords de l'aula."
 },
 {
-  id: "estol-nuvols", tipus: ["Poesia", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897265.gif", valors: ["Respecte per la natura", "Imaginació"], titol: "Estol de núvols", autor: "Irma Borges i Mo Gutiérrez Serna", any: 2025,
+  id: "estol-nuvols", lletra: ["Lletra d'impremta"], tipus: ["Poesia", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897265.gif", valors: ["Respecte per la natura", "Imaginació"], titol: "Estol de núvols", autor: "Irma Borges i Mo Gutiérrez Serna", any: 2025,
   original: {},
   traduccio: {"titol": "Estol de núvols", "editorial": "Akiara Books", "any": 2025, "traductor": "Dani Espresate"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1049,7 +1050,7 @@ window.LLIBRES = [
   mestre: "Poemes breus per mirar i nomenar la natura. Funciona bé llegint-ne un cada dia i sortint al pati a buscar altres «núvols»."
 },
 {
-  id: "nen-amb-flors-cap", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841040611.gif", valors: ["Amistat", "Cura"], titol: "El nen amb flors al cap", autor: "Jarvis", any: 2022,
+  id: "nen-amb-flors-cap", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841040611.gif", valors: ["Amistat", "Cura"], titol: "El nen amb flors al cap", autor: "Jarvis", any: 2022,
   original: {"titol": "The Boy with Flowers in His Hair", "llengua": "anglès"},
   traduccio: {"titol": "El nen amb flors al cap", "editorial": "NubeOcho", "any": 2025},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1058,7 +1059,7 @@ window.LLIBRES = [
   mestre: "Metàfora delicada de qui passa un mal moment. Obre converses sobre malaltia, tristesa i maneres d'acompanyar sense haver de donar-hi una única lectura."
 },
 {
-  id: "no-es-pantera", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841289506.gif", valors: ["Imaginació", "Perseverança"], titol: "No és una pantera", autor: "Cristina Pieropan", any: 2025,
+  id: "no-es-pantera", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841289506.gif", valors: ["Imaginació", "Perseverança"], titol: "No és una pantera", autor: "Cristina Pieropan", any: 2025,
   original: {},
   traduccio: {"titol": "No és una pantera", "editorial": "Ekaré", "any": 2025, "traductor": "Oblit Baseiria"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1076,7 +1077,7 @@ window.LLIBRES = [
   mestre: "Humor tendre sobre les manies i la dificultat de compartir. El canvi del personatge s'entén sense necessitat de moralitzar."
 },
 {
-  id: "any-molt-enfeinat", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841038707.gif", valors: ["Respecte per la natura", "Amistat"], titol: "Un any molt enfeinat", autor: "Leo Lionni", any: 1992,
+  id: "any-molt-enfeinat", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841038707.gif", valors: ["Respecte per la natura", "Amistat"], titol: "Un any molt enfeinat", autor: "Leo Lionni", any: 1992,
   original: {"titol": "A Busy Year", "llengua": "anglès"},
   traduccio: {"titol": "Un any molt enfeinat", "editorial": "Kalandraka", "any": 2025, "traductor": "Maria Lucchetti"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1094,7 +1095,7 @@ window.LLIBRES = [
   mestre: "Relat sobre els rituals de la nit i el valor de llegir a algú altre. Es pot aprofitar per ordenar seqüències i iniciar parelles lectores."
 },
 {
-  id: "viatge-per-costa-amb", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788447/978844795387.gif", valors: ["Curiositat", "Respecte per la natura"], titol: "Viatge per la costa amb el Ratolí", autor: "William Snow i Alice Melvin", any: 2025,
+  id: "viatge-per-costa-amb", serie: "Llibres del Ratolí", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788447/978844795387.gif", valors: ["Curiositat", "Respecte per la natura"], titol: "Viatge per la costa amb el Ratolí", autor: "William Snow i Alice Melvin", any: 2025,
   original: {"llengua": "anglès"},
   traduccio: {"titol": "Viatge per la costa amb el Ratolí", "editorial": "Baula", "any": 2025, "traductor": "Maria Luna Cuberta"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1157,7 +1158,7 @@ window.LLIBRES = [
   mestre: "Dues vides paral·leles que el lector veu alhora. Útil per parlar de la solitud i per observar com canvien els personatges quan surten de la rutina."
 },
 {
-  id: "papallona", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841259290.gif", valors: ["Identitat", "Família"], titol: "Papallona", autor: "Marc Majewski", any: 2022,
+  id: "papallona", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841259290.gif", valors: ["Identitat", "Família"], titol: "Papallona", autor: "Marc Majewski", any: 2022,
   original: {"titol": "Butterfly Child", "llengua": "anglès"},
   traduccio: {"titol": "Papallona", "editorial": "Ekaré", "any": 2023, "traductor": "Matías Adam Barrios"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1166,7 +1167,7 @@ window.LLIBRES = [
   mestre: "Text breu sobre l'expressió personal, la burla i el suport familiar. Convé donar temps al grup per parlar de què senten els qui miren."
 },
 {
-  id: "constructor-murs", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841755587.gif", valors: ["Convivència", "Respecte per la natura"], titol: "El constructor de murs", autor: "Arianna Squilloni i Decur", any: 2023,
+  id: "constructor-murs", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841755587.gif", valors: ["Convivència", "Respecte per la natura"], titol: "El constructor de murs", autor: "Arianna Squilloni i Decur", any: 2023,
   original: {},
   traduccio: {"titol": "El constructor de murs", "editorial": "A buen paso", "any": 2023},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1175,7 +1176,7 @@ window.LLIBRES = [
   mestre: "Faula sobre la propietat, les fronteres i la por de l'altre. Fa pensar en quins murs aixequem i què deixen fora."
 },
 {
-  id: "plic-ploc-cor-pluja", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841755591.gif", valors: ["Imaginació", "Respecte per la natura"], titol: "Plic ploc. El cor de la pluja", autor: "María José Ferrada i Marco Paschetta", any: 2023,
+  id: "plic-ploc-cor-pluja", lletra: ["Lletra de pal"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841755591.gif", valors: ["Imaginació", "Respecte per la natura"], titol: "Plic ploc. El cor de la pluja", autor: "María José Ferrada i Marco Paschetta", any: 2023,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Plic ploc. El cor de la pluja", "editorial": "A buen paso", "any": 2023, "traductor": "Clara Jubete"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1193,7 +1194,7 @@ window.LLIBRES = [
   mestre: "Àlbum visual que relaciona creació i consum de recursos. Demana llegir les imatges amb atenció i obre un debat ambiental senzill i potent."
 },
 {
-  id: "fem-veure-que", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257051.gif", valors: ["Imaginació", "Amistat"], titol: "Fem veure que…", autor: "André Marois i Gérard DuBois", any: 2023,
+  id: "fem-veure-que", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257051.gif", valors: ["Imaginació", "Amistat"], titol: "Fem veure que…", autor: "André Marois i Gérard DuBois", any: 2023,
   original: {"llengua": "francès"},
   traduccio: {"titol": "Fem veure que…", "editorial": "Libros del Zorro Rojo", "any": 2023},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1229,7 +1230,7 @@ window.LLIBRES = [
   mestre: "Història serena sobre l'amistat entre caràcters oposats. Permet parlar de què estem disposats a fer per un amic i de què no cal canviar."
 },
 {
-  id: "gracies", tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841281185.gif", valors: ["Alegria", "Curiositat"], titol: "Gràcies", autor: "Icinori", any: 2024,
+  id: "gracies", lletra: ["Lletra de pal"], tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841281185.gif", valors: ["Alegria", "Curiositat"], titol: "Gràcies", autor: "Icinori", any: 2024,
   original: {"titol": "Merci", "llengua": "francès"},
   traduccio: {"titol": "Gràcies", "editorial": "Ekaré", "any": 2024, "traductor": "Mercedes Palomar"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1238,7 +1239,7 @@ window.LLIBRES = [
   mestre: "Imaginari visual que és també una lliçó d'atenció. Es pot començar o acabar el dia afegint-hi un «gràcies» de cada alumne."
 },
 {
-  id: "nit-jardi", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257053.gif", valors: ["Curiositat", "Respecte per la natura"], titol: "Una nit al jardí", autor: "Anne Crausaz", any: 2023,
+  id: "nit-jardi", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257053.gif", valors: ["Curiositat", "Respecte per la natura"], titol: "Una nit al jardí", autor: "Anne Crausaz", any: 2023,
   original: {"llengua": "francès"},
   traduccio: {"titol": "Una nit al jardí", "editorial": "Libros del Zorro Rojo", "any": 2023, "traductor": "Francesc Massana"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1247,7 +1248,7 @@ window.LLIBRES = [
   mestre: "Àlbum documental molt visual sobre la fauna nocturna. Convida a l'observació directa i a fer un quadern de camp."
 },
 {
-  id: "barret-magic", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841009029.gif", valors: ["Cura", "Bondat"], titol: "El barret màgic", autor: "Mireille Messier i Charlotte Parent", any: 2024,
+  id: "barret-magic", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841009029.gif", valors: ["Cura", "Bondat"], titol: "El barret màgic", autor: "Mireille Messier i Charlotte Parent", any: 2024,
   original: {"llengua": "francès"},
   traduccio: {"titol": "El barret màgic", "editorial": "Flamboyant", "any": 2024, "traductor": "Marta Breu"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1265,7 +1266,7 @@ window.LLIBRES = [
   mestre: "Humor i hipèrbole a partir d'un animal fascinant. Convida a contrastar què és exageració i què és dada real."
 },
 {
-  id: "vint-preguntes", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841263539.gif", valors: ["Curiositat", "Imaginació"], titol: "Vint preguntes", autor: "Mac Barnett i Christian Robinson", any: 2023,
+  id: "vint-preguntes", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841263539.gif", valors: ["Curiositat", "Imaginació"], titol: "Vint preguntes", autor: "Mac Barnett i Christian Robinson", any: 2023,
   original: {"titol": "Twenty Questions", "llengua": "anglès"},
   traduccio: {"titol": "Vint preguntes", "editorial": "Libros del Zorro Rojo", "any": 2024, "traductor": "Estrella B. del Castillo"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1274,7 +1275,7 @@ window.LLIBRES = [
   mestre: "No té cap història tancada: cada doble pàgina és una provocació per conversar. Perfecte per a un ritual de «la pregunta del dia»."
 },
 {
-  id: "cami-dels-estels", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614906.gif", valors: ["Imaginació", "Por"], titol: "El camí dels estels", autor: "Landis Blair", any: 2023,
+  id: "cami-dels-estels", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614906.gif", valors: ["Imaginació", "Por"], titol: "El camí dels estels", autor: "Landis Blair", any: 2023,
   original: {"titol": "The Night Tent", "llengua": "anglès"},
   traduccio: {"titol": "El camí dels estels", "editorial": "Joventut", "any": 2024, "traductor": "Raquel Solà"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1310,7 +1311,7 @@ window.LLIBRES = [
   mestre: "El color i el soroll creixen a mesura que s'omple el carreró. Serveix per parlar del dret a estar sol i de com demanar-ho sense ferir."
 },
 {
-  id: "sol", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841737646.gif", valors: ["Família", "Imaginació"], titol: "Sol", autor: "Sam Usher", any: 2017,
+  id: "sol", serie: "Llibres del nen i l'avi de Sam Usher", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841737646.gif", valors: ["Família", "Imaginació"], titol: "Sol", autor: "Sam Usher", any: 2017,
   original: {"titol": "Sun", "llengua": "anglès"},
   traduccio: {"titol": "Sol", "editorial": "Plataforma", "any": 2019, "traductor": "Emma de Porrata"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1329,7 +1330,7 @@ window.LLIBRES = [
   mestre: "Uneix aventura i documentació. Les pàgines finals expliquen l'origen de cada espècie i si està en perill, un bon punt de partida per a una recerca."
 },
 {
-  id: "lleo-felic", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139909233.gif", valors: ["Por", "Amistat"], titol: "El lleó feliç", autor: "Louise Fatio i Roger Duvoisin", any: 1954,
+  id: "lleo-felic", serie: "Llibres del lleó feliç", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139909233.gif", valors: ["Por", "Amistat"], titol: "El lleó feliç", autor: "Louise Fatio i Roger Duvoisin", any: 1954,
   original: {"titol": "The Happy Lion", "llengua": "anglès"},
   traduccio: {"titol": "El lleó feliç", "editorial": "Lata de Sal", "any": 2026},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1356,7 +1357,7 @@ window.LLIBRES = [
   mestre: "Conversa imaginària que celebra el joc simbòlic. Es pot continuar escrivint i representant trucades entre companys amb objectes quotidians."
 },
 {
-  id: "amiga-gallina", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001637.gif", valors: ["Amistat", "Valentia"], titol: "Amiga gallina", autor: "Juan Arjona i París", any: 2025,
+  id: "amiga-gallina", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001637.gif", valors: ["Amistat", "Valentia"], titol: "Amiga gallina", autor: "Juan Arjona i París", any: 2025,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Amiga gallina", "editorial": "A buen paso", "any": 2025, "traductor": "Joana Morales Sabalete"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1428,7 +1429,7 @@ window.LLIBRES = [
   mestre: "Mostra amb gràcia com s'obre una amistat tancada. Útil quan arriba algú nou al grup o hi ha colles molt fixes."
 },
 {
-  id: "dos-robots", tipus: ["Còmic", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788411/978841158199.gif", valors: ["Amistat", "Curiositat"], titol: "Dos robots", autor: "Jaume Copons i Liliana Fortuny", any: 2025,
+  id: "dos-robots", lletra: ["Lletra de pal"], tipus: ["Còmic", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788411/978841158199.gif", valors: ["Amistat", "Curiositat"], titol: "Dos robots", autor: "Jaume Copons i Liliana Fortuny", any: 2025,
   edicio: {"titol": "Dos robots", "editorial": "Combel", "any": 2025},
   serie: "Rob i Ot", ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
   generes: ["Humor", "Ciència-ficció"],
@@ -1436,7 +1437,7 @@ window.LLIBRES = [
   mestre: "Primer còmic amb text breu. La ignorància dels robots permet explicar coses quotidianes com si fos la primera vegada."
 },
 {
-  id: "berta-jo", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788411/978841158183.gif", valors: ["Créixer", "Por"], titol: "La Berta i jo", autor: "Beatrice Alemagna", any: 2025,
+  id: "berta-jo", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788411/978841158183.gif", valors: ["Créixer", "Por"], titol: "La Berta i jo", autor: "Beatrice Alemagna", any: 2025,
   original: {"llengua": "anglès"},
   traduccio: {"titol": "La Berta i jo", "editorial": "Combel", "any": 2025, "traductor": "Bel Olid"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1472,7 +1473,7 @@ window.LLIBRES = [
   mestre: "Narrat des del punt de vista del gos, amb figures modelades i fotografiades. Molt útil per practicar el canvi de narrador."
 },
 {
-  id: "clara", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614888.gif", valors: ["Valentia", "Curiositat"], titol: "Clara", autor: "Marianna Coppo", any: 2024,
+  id: "clara", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614888.gif", valors: ["Valentia", "Curiositat"], titol: "Clara", autor: "Marianna Coppo", any: 2024,
   original: {"llengua": "italià"},
   traduccio: {"titol": "Clara", "editorial": "Joventut", "any": 2024, "traductor": "Mireia Alegre Clanxet"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1509,7 +1510,7 @@ window.LLIBRES = [
   mestre: "Amb una paraula per pàgina, tot el pes és a la imatge. Va bé per construir relats orals i ampliar vocabulari en castellà."
 },
 {
-  id: "berbena-colibri", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897234.gif", valors: ["Amistat", "Respecte a la diferència"], titol: "Berbena i Colibrí", autor: "Fran Pintadera i Ana Sender", any: 2023,
+  id: "berbena-colibri", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897234.gif", valors: ["Amistat", "Respecte a la diferència"], titol: "Berbena i Colibrí", autor: "Fran Pintadera i Ana Sender", any: 2023,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Berbena i Colibrí", "editorial": "Akiara Books", "any": 2023, "traductor": "Elena Martín Valls"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1527,7 +1528,7 @@ window.LLIBRES = [
   mestre: "Conte sobre rebre i donar. Fa evident com de fàcil és pensar només en un mateix i com es pot arreglar plegats."
 },
 {
-  id: "george-martha", tipus: ["Recull de contes"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841258292.gif", valors: ["Amistat", "Bondat"], titol: "En George i la Martha", autor: "James Marshall", any: 1972,
+  id: "george-martha", serie: "En George i la Martha", tipus: ["Recull de contes", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841258292.gif", valors: ["Amistat", "Bondat"], titol: "En George i la Martha", autor: "James Marshall", any: 1972,
   original: {"titol": "George and Martha", "llengua": "anglès"},
   traduccio: {"titol": "En George i la Martha", "editorial": "Salòria", "any": 2024, "traductor": "Marc Donat Balcells"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1554,7 +1555,7 @@ window.LLIBRES = [
   mestre: "Celebra la imaginació com a riquesa de tothom. Porta directament a dibuixar i descriure el barret de cada alumne."
 },
 {
-  id: "otto-punxa", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001621.gif", valors: ["Cura", "Perseverança"], titol: "Otto i Punxa", autor: "Uxue Juárez i Neus Caamaño", any: 2024,
+  id: "otto-punxa", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001621.gif", valors: ["Cura", "Perseverança"], titol: "Otto i Punxa", autor: "Uxue Juárez i Neus Caamaño", any: 2024,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Otto i Punxa", "editorial": "A buen paso", "any": 2024, "traductor": "Joana Morales"},
   ordreLectura: 0.2, mecr: "A1", etapes: ["Primària"], curs: "1r – 3r de primària",
@@ -1643,7 +1644,7 @@ window.LLIBRES = [
   mestre: "Juga amb el doble sentit d'un nyanyo i amb l'espera. Va bé per formular hipòtesis i treballar expressions figurades."
 },
 {
-  id: "consultori-senyora-ainou", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791387/979138761409.gif", valors: ["Imaginació", "Bondat"], titol: "El consultori de la senyora Ainou", autor: "Meritxell Martí i Rocio Bonilla", any: 2025,
+  id: "consultori-senyora-ainou", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791387/979138761409.gif", valors: ["Imaginació", "Bondat"], titol: "El consultori de la senyora Ainou", autor: "Meritxell Martí i Rocio Bonilla", any: 2025,
   edicio: {"titol": "El consultori de la senyora Ainou", "editorial": "Flamboyant", "any": 2025},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
   generes: ["Humor", "Contes"],
@@ -1651,7 +1652,7 @@ window.LLIBRES = [
   mestre: "Bon model per treballar la carta i la resposta. Els alumnes poden obrir un consultori de classe i contestar per torns."
 },
 {
-  id: "dona-multiplicada-o-dividida", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139903685.gif", valors: ["Igualtat de gènere", "Cura"], titol: "La dona multiplicada (o dividida)", autor: "Elena Losada i Amanda Mijangos", any: 2025,
+  id: "dona-multiplicada-o-dividida", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139903685.gif", valors: ["Igualtat de gènere", "Cura"], titol: "La dona multiplicada (o dividida)", autor: "Elena Losada i Amanda Mijangos", any: 2025,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "La dona multiplicada (o dividida)", "editorial": "Ekaré", "any": 2025, "traductor": "Teresa Duran"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1669,7 +1670,7 @@ window.LLIBRES = [
   mestre: "Text literari que acompanya fotografies en blanc i negre. Interessant per parlar de la captivitat i d'un altre temps de la fotografia d'animals."
 },
 {
-  id: "pataslargas-misterio-profundidades", tipus: ["Còmic"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841973744.gif", valors: ["Curiositat", "Valentia"], titol: "Pataslargas y el misterio de las profundidades", autor: "Matthias Picard", any: 2025,
+  id: "pataslargas-misterio-profundidades", serie: "Pataslargas", tipus: ["Còmic", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841973744.gif", valors: ["Curiositat", "Valentia"], titol: "Pataslargas y el misterio de las profundidades", autor: "Matthias Picard", any: 2025,
   original: {"llengua": "francès"},
   traduccio: null,
   edicio: {"titol": "Pataslargas y el misterio de las profundidades", "editorial": "Fulgencio Pimentel", "any": 2025, "detalls": "En castellà. Traducció de Joana Carro Pérez"},
@@ -1679,7 +1680,7 @@ window.LLIBRES = [
   mestre: "Còmic en relleu que es llegeix sobretot amb la vista. Va bé per descriure espais i per a lectors que se senten lluny del text."
 },
 {
-  id: "finestres", tipus: ["Poesia", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001611.gif", valors: ["Imaginació", "Curiositat"], titol: "Finestres", autor: "Dani Espresate i Marta Comín", any: 2024,
+  id: "finestres", lletra: ["Lletra d'impremta"], tipus: ["Poesia", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001611.gif", valors: ["Imaginació", "Curiositat"], titol: "Finestres", autor: "Dani Espresate i Marta Comín", any: 2024,
   original: {},
   traduccio: {"titol": "Finestres", "editorial": "A buen paso", "any": 2024},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1724,7 +1725,7 @@ window.LLIBRES = [
   mestre: "Història en capítols curts amb un humor desvergonyit. Molt útil per fer el pas de l'àlbum a lectures una mica més llargues."
 },
 {
-  id: "nina-milo-dia-pesca", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614786.gif", valors: ["Amistat", "Enginy"], titol: "Nina i Milo. Un dia de pesca", autor: "Marianne Dubuc", any: 2022,
+  id: "nina-milo-dia-pesca", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788426/978842614786.gif", valors: ["Amistat", "Enginy"], titol: "Nina i Milo. Un dia de pesca", autor: "Marianne Dubuc", any: 2022,
   original: {"llengua": "francès"},
   traduccio: {"titol": "Nina i Milo. Un dia de pesca", "editorial": "Joventut", "any": 2022, "traductor": "Raquel Solà i Garcia"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1742,7 +1743,7 @@ window.LLIBRES = [
   mestre: "Conte de fades modern amb estructura clàssica i germans que s'ajuden. Les aventures només insinuades són una invitació perfecta a escriure."
 },
 {
-  id: "som-animals-humans", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841241666.gif", valors: ["Identitat", "Coneixement"], titol: "Som animals humans", autor: "Rosie Haine", any: 2022,
+  id: "som-animals-humans", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841241666.gif", valors: ["Identitat", "Coneixement"], titol: "Som animals humans", autor: "Rosie Haine", any: 2022,
   original: {"titol": "We Are Human Animals", "llengua": "anglès"},
   traduccio: {"titol": "Som animals humans", "editorial": "Ekaré", "any": 2022, "traductor": "Marta Gil Santacana"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1751,7 +1752,7 @@ window.LLIBRES = [
   mestre: "Acosta la prehistòria a través del que tenim en comú. Serveix per obrir un projecte i situar l'ésser humà com un animal més."
 },
 {
-  id: "ardillas-no-comen-rosquillas", tipus: ["Còmic"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788467/978846795196.gif", valors: ["Amistat", "Enginy"], titol: "Las ardillas (no) comen rosquillas", autor: "Mika Song", any: 2020,
+  id: "ardillas-no-comen-rosquillas", serie: "Norma y Panchi", tipus: ["Còmic", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788467/978846795196.gif", valors: ["Amistat", "Enginy"], titol: "Las ardillas (no) comen rosquillas", autor: "Mika Song", any: 2020,
   original: {"titol": "Donut Feed the Squirrels", "llengua": "anglès"},
   traduccio: null,
   edicio: {"titol": "Las ardillas (no) comen rosquillas", "editorial": "Norma", "any": 2022, "detalls": "En castellà"},
@@ -1770,7 +1771,7 @@ window.LLIBRES = [
   mestre: "Àlbum llarg i contemplatiu sobre el canvi. Va molt bé per parlar de comiats, de decisions i del que ens emportem quan comencem de nou."
 },
 {
-  id: "desventures-porc-magistral-biblioteca", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882194.gif", valors: ["Deure", "Enginy"], titol: "Desventures d'un porc magistral a la Biblioteca Nacional", autor: "Marta Azcona i Anna Font", any: 2024,
+  id: "desventures-porc-magistral-biblioteca", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882194.gif", valors: ["Deure", "Enginy"], titol: "Desventures d'un porc magistral a la Biblioteca Nacional", autor: "Marta Azcona i Anna Font", any: 2024,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Desventures d'un porc magistral a la Biblioteca Nacional", "editorial": "Takatuka", "any": 2024, "traductor": "Roser Rimbau"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1815,7 +1816,7 @@ window.LLIBRES = [
   mestre: "Àlbum en format de còmic sobre la mort d'una mascota. Útil per parlar del dol i de com expliquem les coses difícils. Convé llegir-lo abans de compartir-lo."
 },
 {
-  id: "sa-altesa-llim-princesa", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001629.gif", valors: ["Família", "Por"], titol: "Sa Altesa Llim, Princesa de Fang", autor: "Beatrice Alemagna", any: 2025,
+  id: "sa-altesa-llim-princesa", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001629.gif", valors: ["Família", "Por"], titol: "Sa Altesa Llim, Princesa de Fang", autor: "Beatrice Alemagna", any: 2025,
   original: {},
   traduccio: {"titol": "Sa Altesa Llim, Princesa de Fang", "editorial": "A buen paso", "any": 2025, "traductor": "Maria Luna Cuberta"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1904,7 +1905,7 @@ window.LLIBRES = [
   mestre: "Clàssic britànic amb frases repetides i un canvi de vida divertit. Es presta a parlar de la propietat i de les segones oportunitats."
 },
 {
-  id: "veig-veig-que-veus", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257056.gif", valors: ["Curiositat", "Respecte per la natura"], titol: "Veig veig, què veus?", autor: "Raphaël Martin i Claire Schvartz", any: 2023,
+  id: "veig-veig-que-veus", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257056.gif", valors: ["Curiositat", "Respecte per la natura"], titol: "Veig veig, què veus?", autor: "Raphaël Martin i Claire Schvartz", any: 2023,
   original: {"llengua": "francès"},
   traduccio: {"titol": "Veig veig, què veus?", "editorial": "Libros del Zorro Rojo", "any": 2023, "traductor": "Raquel Solà"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1922,7 +1923,7 @@ window.LLIBRES = [
   mestre: "Còmic d'històries breus amb dos caràcters complementaris. Bon suport per parlar de com un amic ens ajuda a atrevir-nos."
 },
 {
-  id: "bardissa-secreta-conte-mar", tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841873365.gif", valors: ["Amistat", "Valentia"], titol: "La Bardissa Secreta. Conte de mar", autor: "Jill Barklem", any: 1990,
+  id: "bardissa-secreta-conte-mar", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841873365.gif", valors: ["Amistat", "Valentia"], titol: "La Bardissa Secreta. Conte de mar", autor: "Jill Barklem", any: 1990,
   original: {"titol": "Sea Story", "llengua": "anglès"},
   traduccio: {"titol": "La Bardissa Secreta. Conte de mar", "editorial": "Blackie Books", "any": 2023, "traductor": "Marina Espasa"},
   serie: "La Bardissa Secreta", ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1941,7 +1942,7 @@ window.LLIBRES = [
   mestre: "Relat amb regust de mite sud-americà. Permet parlar de les cultures de la selva i de la música com a llenguatge compartit."
 },
 {
-  id: "nen-canibal", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882159.gif", valors: ["Família", "Sentit crític"], titol: "Nen caníbal", autor: "Fran Pintadera i Raúl Nieto Guridi", any: 2023,
+  id: "nen-canibal", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882159.gif", valors: ["Família", "Sentit crític"], titol: "Nen caníbal", autor: "Fran Pintadera i Raúl Nieto Guridi", any: 2023,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Nen caníbal", "editorial": "Takatuka", "any": 2023, "traductor": "Pere Comellas"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1950,7 +1951,7 @@ window.LLIBRES = [
   mestre: "Humor negre amb exageració evident. Convé situar-lo com a joc literari i comentar el tòpic del «salvatge» que parodia."
 },
 {
-  id: "histories-bon-pas", tipus: ["Recull de contes"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841755593.gif", valors: ["Imaginació", "Coneixement"], titol: "Històries a bon pas", autor: "Mar Benegas i Simone Rea", any: 2023,
+  id: "histories-bon-pas", lletra: ["Lletra d'impremta"], tipus: ["Recull de contes"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788417/978841755593.gif", valors: ["Imaginació", "Coneixement"], titol: "Històries a bon pas", autor: "Mar Benegas i Simone Rea", any: 2023,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Històries a bon pas", "editorial": "A buen paso", "any": 2023, "traductor": "Joana Morales Sabalete"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1959,7 +1960,7 @@ window.LLIBRES = [
   mestre: "Relats enllaçats per un narrador que passeja i escolta. Bon exemple per parlar de l'ofici d'explicar contes."
 },
 {
-  id: "llibre-blau", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257058.gif", valors: ["Família", "Imaginació"], titol: "El llibre blau", autor: "Germano Zullo i Albertine", any: 2023,
+  id: "llibre-blau", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841257058.gif", valors: ["Família", "Imaginació"], titol: "El llibre blau", autor: "Germano Zullo i Albertine", any: 2023,
   original: {"llengua": "francès"},
   traduccio: {"titol": "El llibre blau", "editorial": "Libros del Zorro Rojo", "any": 2023, "traductor": "Pau Hernández"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1968,7 +1969,7 @@ window.LLIBRES = [
   mestre: "La lectura compartida es converteix en viatge. Permet parlar dels rituals de casa i de com el lector també construeix la història."
 },
 {
-  id: "detectiu-paris", tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841988939.gif", valors: ["Enginy", "Curiositat"], titol: "Detectiu a París", autor: "Soledad Romero Mariño i Iratxe López de Munáin", any: 2024,
+  id: "detectiu-paris", lletra: ["Lletra d'impremta"], tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841988939.gif", valors: ["Enginy", "Curiositat"], titol: "Detectiu a París", autor: "Soledad Romero Mariño i Iratxe López de Munáin", any: 2024,
   original: {},
   traduccio: {"titol": "Detectiu a París", "editorial": "Zahorí de Ideas", "any": 2024},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -1977,7 +1978,7 @@ window.LLIBRES = [
   mestre: "Llibre joc d'observació i memòria visual. Permet situar llocs en un plànol i redactar un informe de detectiu."
 },
 {
-  id: "calavera", tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841002587.gif", valors: ["Valentia", "Amistat"], titol: "La calavera", autor: "Jon Klassen", any: 2023,
+  id: "calavera", lletra: ["Lletra d'impremta"], tipus: ["Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841002587.gif", valors: ["Valentia", "Amistat"], titol: "La calavera", autor: "Jon Klassen", any: 2023,
   original: {"titol": "The Skull", "llengua": "anglès"},
   traduccio: {"titol": "La calavera", "editorial": "Blackie Books", "any": 2024, "traductor": "Elena Martí"},
   ordreLectura: 0.4, mecr: "A1", etapes: ["Primària"], curs: "2n – 4t de primària",
@@ -2004,7 +2005,7 @@ window.LLIBRES = [
   mestre: "El canvi de papers fa evident com tractem els animals. Bon punt de partida per a un text argumentatiu a favor o en contra."
 },
 {
-  id: "metode-xof", tipus: ["Novel·la"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841818773.gif", valors: ["Justícia", "Família"], titol: "El Mètode Xof", autor: "Roddy Doyle i Brian Ajhar", any: 2000,
+  id: "metode-xof", serie: "Llibres de la família Mack", lletra: ["Lletra d'impremta"], tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841818773.gif", valors: ["Justícia", "Família"], titol: "El Mètode Xof", autor: "Roddy Doyle i Brian Ajhar", any: 2000,
   original: {"titol": "The Giggler Treatment", "llengua": "anglès"},
   traduccio: {"titol": "El Mètode Xof", "editorial": "Blackie Books", "any": 2021, "traductor": "Armand Caraben"},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2021,7 +2022,7 @@ window.LLIBRES = [
   mestre: "Viatge iniciàtic amb un llenguatge ric i inventiu. Demana lectura acompanyada i és excel·lent per parlar de la identitat i jugar amb paraules inventades."
 },
 {
-  id: "can-desastre", tipus: ["Còmic"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841002505.gif", valors: ["Convivència", "Amistat"], titol: "Can desastre", autor: "Roberta Vázquez", any: 2024,
+  id: "can-desastre", lletra: ["Lletra d'impremta"], tipus: ["Còmic"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841002505.gif", valors: ["Convivència", "Amistat"], titol: "Can desastre", autor: "Roberta Vázquez", any: 2024,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Can desastre", "editorial": "Blackie Books", "any": 2024, "traductor": "Helena Lamuela"},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2073,7 +2074,7 @@ window.LLIBRES = [
   mestre: "Poemes que treballen la consciència ortogràfica jugant. Els alumnes poden buscar altres parelles de paraules i fer-ne un vers."
 },
 {
-  id: "reina-cova", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841917238.gif", valors: ["Família", "Créixer"], titol: "La reina a la cova", autor: "Júlia Sardà", any: 2021,
+  id: "reina-cova", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841917238.gif", valors: ["Família", "Créixer"], titol: "La reina a la cova", autor: "Júlia Sardà", any: 2021,
   original: {"titol": "The Queen in the Cave", "llengua": "anglès"},
   traduccio: {"titol": "La reina a la cova", "editorial": "Blackie Books", "any": 2023, "traductor": "Tina Vallès"},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2082,7 +2083,7 @@ window.LLIBRES = [
   mestre: "Àlbum ric en detalls sobre deixar enrere la infantesa. La distància entre la germana gran i les petites dona molt per comentar."
 },
 {
-  id: "contes-desconcertants", tipus: ["Recull de contes"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788491/978849101885.gif", valors: ["Curiositat", "Sentit crític"], titol: "Contes desconcertants", autor: "Oriol Garcia Molsosa i Mercè Galí", any: 2023,
+  id: "contes-desconcertants", lletra: ["Lletra d'impremta"], tipus: ["Recull de contes"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788491/978849101885.gif", valors: ["Curiositat", "Sentit crític"], titol: "Contes desconcertants", autor: "Oriol Garcia Molsosa i Mercè Galí", any: 2023,
   edicio: {"titol": "Contes desconcertants", "editorial": "Combel", "any": 2023},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
   generes: ["Coneixements", "Humor"],
@@ -2107,7 +2108,7 @@ window.LLIBRES = [
   mestre: "Novel·la sobre l'amistat entre generacions i el valor d'escriure a mà. Es pot acompanyar d'un intercanvi de notes a l'aula."
 },
 {
-  id: "tiffky-doofky", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841818767.gif", valors: ["Amor", "Perseverança"], titol: "Tiffky Doofky", autor: "William Steig", any: 1978,
+  id: "tiffky-doofky", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841818767.gif", valors: ["Amor", "Perseverança"], titol: "Tiffky Doofky", autor: "William Steig", any: 1978,
   original: {"titol": "Tiffky Doofky", "llengua": "anglès"},
   traduccio: {"titol": "Tiffky Doofky", "editorial": "Blackie Books", "any": 2021, "traductor": "Yannick Garcia"},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2125,7 +2126,7 @@ window.LLIBRES = [
   mestre: "Lectura breu i humorística per guanyar autonomia. Porta a parlar de què vol dir portar-se bé i de la influència dels llibres."
 },
 {
-  id: "diari-gat-assassi", tipus: ["Novel·la"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791388/979138815454.gif", valors: ["Sentit crític", "Família"], titol: "Diari d'un gat assassí", autor: "Anne Fine", any: 1994,
+  id: "diari-gat-assassi", serie: "Llibres d'en Tuffy, el gat assassí", tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791388/979138815454.gif", valors: ["Sentit crític", "Família"], titol: "Diari d'un gat assassí", autor: "Anne Fine", any: 1994,
   original: {"titol": "The Diary of a Killer Cat", "llengua": "anglès"},
   traduccio: {"titol": "Diari d'un gat assassí", "editorial": "Blackie Books", "any": 2026, "traductor": "Isabel Obiols"},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2143,7 +2144,7 @@ window.LLIBRES = [
   mestre: "Capítols breus en forma de diari, amb un humor desvergonyit. Invita a escriure el diari de vacances d'un altre animal."
 },
 {
-  id: "misteri-faigs-purpuris", tipus: ["Còmic"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139920531.gif", valors: ["Enginy", "Raó i lògica"], titol: "El misteri de Faigs Purpuris", autor: "Jean Leroy i Sylvain Diez", any: 2026,
+  id: "misteri-faigs-purpuris", lletra: ["Lletra de pal"], tipus: ["Còmic"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791399/979139920531.gif", valors: ["Enginy", "Raó i lògica"], titol: "El misteri de Faigs Purpuris", autor: "Jean Leroy i Sylvain Diez", any: 2026,
   original: {"llengua": "francès"},
   traduccio: {"titol": "El misteri de Faigs Purpuris", "editorial": "Libros del Zorro Rojo", "any": 2026},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2161,7 +2162,7 @@ window.LLIBRES = [
   mestre: "Humor negre i tendresa per parlar de solituds i amistats inesperades. Permet revisar els tòpics del vampir clàssic."
 },
 {
-  id: "coreografies-animals", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791387/979138770952.gif", valors: ["Curiositat", "Enginy"], titol: "Coreografies animals", autor: "Núria Solsona", any: 2025,
+  id: "coreografies-animals", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791387/979138770952.gif", valors: ["Curiositat", "Enginy"], titol: "Coreografies animals", autor: "Núria Solsona", any: 2025,
   original: {},
   traduccio: {"titol": "Coreografies animals", "editorial": "Zahorí de Ideas", "any": 2025},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2270,7 +2271,7 @@ window.LLIBRES = [
   mestre: "Sàtira del turisme i de la tecnologia que gira el safari del revés. Permet escriure una guia de viatge des dels ulls d'un animal."
 },
 {
-  id: "quan-cabells-papa-se", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882196.gif", valors: ["Llibertat", "Imaginació"], titol: "Quan els cabells del papa se'n van anar de vacances", autor: "Jörg Mühle", any: 2025,
+  id: "quan-cabells-papa-se", lletra: ["Lletra d'impremta"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882196.gif", valors: ["Llibertat", "Imaginació"], titol: "Quan els cabells del papa se'n van anar de vacances", autor: "Jörg Mühle", any: 2025,
   original: {"llengua": "alemany"},
   traduccio: {"titol": "Quan els cabells del papa se'n van anar de vacances", "editorial": "Takatuka", "any": 2025, "traductor": "Anna Soler Horta"},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2298,7 +2299,7 @@ window.LLIBRES = [
   mestre: "Relat humorístic basat en un fet real. Permet investigar com es pot traslladar un edifici i distingir història i exageració."
 },
 {
-  id: "prohibit-tirar-se-bomba", tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791387/979138771831.gif", valors: ["Amistat", "Pertinença"], titol: "Prohibit tirar-se de bomba", autor: "Ulrich Hub i Jörg Mühle", any: 2026,
+  id: "prohibit-tirar-se-bomba", lletra: ["Lletra d'impremta"], tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791387/979138771831.gif", valors: ["Amistat", "Pertinença"], titol: "Prohibit tirar-se de bomba", autor: "Ulrich Hub i Jörg Mühle", any: 2026,
   original: {"llengua": "alemany"},
   traduccio: {"titol": "Prohibit tirar-se de bomba", "editorial": "Takatuka", "any": 2026, "traductor": "Anna Soler Horta"},
   serie: "L'ànec coix i la gallina cega", ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2334,7 +2335,7 @@ window.LLIBRES = [
   mestre: "Documental temàtic, no cronològic, molt útil per a lectors que busquen dades. Bo per practicar la cerca d'informació amb índex i esquemes."
 },
 {
-  id: "david-colom", tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841940130.gif", valors: ["Amistat", "Enginy"], titol: "David Colom", autor: "Swapna Haddow i Sheena Dempsey", any: 2016,
+  id: "david-colom", lletra: ["Lletra d'impremta"], tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841940130.gif", valors: ["Amistat", "Enginy"], titol: "David Colom", autor: "Swapna Haddow i Sheena Dempsey", any: 2016,
   original: {"titol": "Dave Pigeon", "llengua": "anglès"},
   traduccio: {"titol": "David Colom", "editorial": "Flamboyant", "any": 2023, "traductor": "Anna Llisterri"},
   serie: "David Colom", ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2343,7 +2344,7 @@ window.LLIBRES = [
   mestre: "Plans absurds, diàlegs constants i molts dibuixos. Molt bona opció per passar a la novel·la amb seguretat."
 },
 {
-  id: "gracies-mare-terra", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897222.gif", valors: ["Respecte per la natura", "Diversitat cultural"], titol: "Gràcies, Mare Terra!", autor: "Poble haudenosaunee i Vanina Starkoff", any: 2022,
+  id: "gracies-mare-terra", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897222.gif", valors: ["Respecte per la natura", "Diversitat cultural"], titol: "Gràcies, Mare Terra!", autor: "Poble haudenosaunee i Vanina Starkoff", any: 2022,
   original: {"llengua": "anglès"},
   traduccio: {"titol": "Gràcies, Mare Terra!", "editorial": "Akiara Books", "any": 2022},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2370,7 +2371,7 @@ window.LLIBRES = [
   mestre: "Tires còmiques curtes, perfectes per treballar el gag i l'el·lipsi en quatre vinyetes. Es poden llegir en qualsevol ordre."
 },
 {
-  id: "calle-oca", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841289502.gif", valors: ["Curiositat", "Coneixement"], titol: "Calle de la Oca", autor: "Ana Garralón i María Pascual de la Torre", any: 2024,
+  id: "calle-oca", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841289502.gif", valors: ["Curiositat", "Coneixement"], titol: "Calle de la Oca", autor: "Ana Garralón i María Pascual de la Torre", any: 2024,
   original: {"llengua": "castellà"},
   traduccio: null,
   edicio: {"titol": "Calle de la Oca", "editorial": "Ekaré", "any": 2024, "detalls": "En castellà"},
@@ -2389,7 +2390,7 @@ window.LLIBRES = [
   mestre: "Episodis quotidians narrats amb gran sensibilitat. Bons per llegir en veu alta i parlar de germans, errors i disculpes."
 },
 {
-  id: "buscant-ahmed", tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841289501.gif", valors: ["Desigualtat", "Família"], titol: "Buscant l'Ahmed", autor: "Jesús Ballaz", any: 2024,
+  id: "buscant-ahmed", lletra: ["Lletra de pal"], tipus: ["Conte il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841289501.gif", valors: ["Desigualtat", "Família"], titol: "Buscant l'Ahmed", autor: "Jesús Ballaz", any: 2024,
   original: {"llengua": "castellà"},
   traduccio: {"titol": "Buscant l'Ahmed", "editorial": "Ekaré", "any": 2024, "traductor": "Matías Adam Barrios"},
   ordreLectura: 0.2, mecr: "A2", etapes: ["Primària"], curs: "3r – 5è de primària",
@@ -2454,7 +2455,7 @@ window.LLIBRES = [
   mestre: "Abecedari poètic que allunya les paraules del diccionari. Bon model perquè cada alumne escrigui la seva pròpia definició."
 },
 {
-  id: "evie-animals", tipus: ["Novel·la"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841813469.gif", valors: ["Respecte per la natura", "Valentia"], titol: "L'Evie i els animals", autor: "Matt Haig", any: 2019,
+  id: "evie-animals", serie: "Llibres de l'Evie", tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841813469.gif", valors: ["Respecte per la natura", "Valentia"], titol: "L'Evie i els animals", autor: "Matt Haig", any: 2019,
   original: {"titol": "Evie and the Animals", "llengua": "anglès"},
   traduccio: {"titol": "L'Evie i els animals", "editorial": "Estrella Polar", "any": 2021, "traductor": "Núria Artigas Bellsolell"},
   ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
@@ -2517,7 +2518,7 @@ window.LLIBRES = [
   mestre: "Àlbum colpidor sobre la mort i el despreniment. Per la cruesa d'algunes imatges, convé que el docent el llegeixi abans."
 },
 {
-  id: "ram-males-herbes", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001613.gif", valors: ["Respecte per la natura", "Curiositat"], titol: "Un ram de males herbes", autor: "Àlex Nogués i María Pascual de la Torre", any: 2024,
+  id: "ram-males-herbes", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841001613.gif", valors: ["Respecte per la natura", "Curiositat"], titol: "Un ram de males herbes", autor: "Àlex Nogués i María Pascual de la Torre", any: 2024,
   original: {},
   traduccio: {"titol": "Un ram de males herbes", "editorial": "A buen paso", "any": 2024},
   ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
@@ -2526,7 +2527,7 @@ window.LLIBRES = [
   mestre: "Divulgació botànica amb veu literària. Excel·lent abans de fer un herbari o d'estudiar les plantes dels voltants de l'escola."
 },
 {
-  id: "leyenda-sally-jones", tipus: ["Novel·la gràfica"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788416/978841688480.gif", valors: ["Lleialtat", "Llibertat"], titol: "La leyenda de Sally Jones", autor: "Jakob Wegelius", any: 2008,
+  id: "leyenda-sally-jones", serie: "Llibres de Sally Jones", tipus: ["Novel·la gràfica", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788416/978841688480.gif", valors: ["Lleialtat", "Llibertat"], titol: "La leyenda de Sally Jones", autor: "Jakob Wegelius", any: 2008,
   original: {"titol": "Legenden om Sally Jones", "llengua": "suec"},
   traduccio: null,
   edicio: {"titol": "La leyenda de Sally Jones", "editorial": "Sushi Books", "any": 2024, "detalls": "En castellà. Traducció de Laura Betzabé Osorio Olave"},
@@ -2536,10 +2537,10 @@ window.LLIBRES = [
   mestre: "Biografia fictícia amb una gran força visual. Parla d'explotació, colonialisme i lleialtat, i es pot seguir en un mapa."
 },
 {
-  id: "lightfall-ultima-flama", tipus: ["Còmic", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791387/979138787809.gif", valors: ["Amistat", "Por"], titol: "Lightfall. L'última flama", autor: "Tim Probert", any: 2020,
+  id: "lightfall-ultima-flama", tipus: ["Còmic"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9791387/979138787809.gif", valors: ["Amistat", "Por"], titol: "Lightfall. L'última flama", autor: "Tim Probert", any: 2020,
   original: {"titol": "Lightfall. The Girl & the Galdurian", "llengua": "anglès"},
   traduccio: {"titol": "Lightfall. L'última flama", "editorial": "entreDos", "any": 2026, "traductor": "Yannick Garcia"},
-  serie: "Lightfall", ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
+ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
   generes: ["Fantasia", "Aventures"],
   alumne: "La Bea viu amb el seu avi adoptiu, un porc bruixot. En Cad diu que és un galdurià, l'últim del seu poble. Junts hauran de salvar la llum del món.",
   mestre: "Còmic èpic amb una protagonista que conviu amb l'ansietat. Atractiu per a lectors de fantasia i bo per parlar de la por."
@@ -2571,7 +2572,7 @@ window.LLIBRES = [
   mestre: "Llibre documental que contrasta mites i fonts. Es pot llegir al costat de L'illa del tresor per veure d'on surten els tòpics."
 },
 {
-  id: "manual-versos-dispersos-amb", tipus: ["Poesia", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841855896.gif", valors: ["Imaginació", "Enginy"], titol: "Manual de versos dispersos (amb un polissó)", autor: "Raimon Portell i Gerard Sancho", any: 2024,
+  id: "manual-versos-dispersos-amb", lletra: ["Lletra d'impremta"], tipus: ["Poesia", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841855896.gif", valors: ["Imaginació", "Enginy"], titol: "Manual de versos dispersos (amb un polissó)", autor: "Raimon Portell i Gerard Sancho", any: 2024,
   edicio: {"titol": "Manual de versos dispersos (amb un polissó)", "editorial": "Kalandraka", "any": 2024},
   ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
   generes: ["Poesia", "Llibre joc"],
@@ -2598,16 +2599,16 @@ window.LLIBRES = [
   mestre: "Còmic d'intriga sobre alimentació, publicitat i horts urbans. Molt útil en projectes sobre consum responsable."
 },
 {
-  id: "rentadora-que-no-renta", tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841040751.gif", valors: ["Amistat", "Família"], titol: "La rentadora que no renta", autor: "Sara Molina Rogés i Patricia Hu Jiang", any: 2026,
+  id: "rentadora-que-no-renta", tipus: ["Novel·la"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841040751.gif", valors: ["Amistat", "Família"], titol: "La rentadora que no renta", autor: "Sara Molina Rogés i Patricia Hu Jiang", any: 2026,
   original: {},
   traduccio: {"titol": "La rentadora que no renta", "editorial": "MTM", "any": 2026},
-  serie: "Cròniques dels objectes estranys", ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
+ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
   generes: ["Aventures", "Fantasia"],
   alumne: "L'àvia de la Suyin no deixa mai la seva bossa de flors. Què hi amaga? Ella, en Bruno i en Rai ho volen esbrinar, i aniran a parar molt lluny.",
   mestre: "Sèrie d'aventures amb una colla de nou anys. La relació entre àvia i neta aporta una bona conversa sobre l'herència familiar."
 },
 {
-  id: "volatil", tipus: ["Poesia", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897288.gif", valors: ["Respecte per la natura", "Imaginació"], titol: "Volàtil", autor: "Àlex Nogués i Elena Mompó", any: 2026,
+  id: "volatil", lletra: ["Lletra d'impremta"], tipus: ["Poesia", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841897288.gif", valors: ["Respecte per la natura", "Imaginació"], titol: "Volàtil", autor: "Àlex Nogués i Elena Mompó", any: 2026,
   edicio: {"titol": "Volàtil", "editorial": "Akiara Books", "any": 2026},
   ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
   generes: ["Poesia", "Natura i animals"],
@@ -2651,7 +2652,7 @@ window.LLIBRES = [
   mestre: "Versió en còmic d'una novel·la molt llegida a França. Parla del dol i dels secrets familiars amb un humor que alleugereix."
 },
 {
-  id: "willoughby", tipus: ["Novel·la"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841264460.gif", valors: ["Família", "Sentit crític"], titol: "Els Willoughby", autor: "Lois Lowry", any: 2008,
+  id: "willoughby", serie: "Els Willoughby", tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788412/978841264460.gif", valors: ["Família", "Sentit crític"], titol: "Els Willoughby", autor: "Lois Lowry", any: 2008,
   original: {"titol": "The Willoughbys", "llengua": "anglès"},
   traduccio: {"titol": "Els Willoughby", "editorial": "Salòria", "any": 2023, "traductor": "Marc Donat"},
   ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
@@ -2679,7 +2680,7 @@ window.LLIBRES = [
   mestre: "Còmic amb humor macabre sobre la por i el que mirem abans d'hora. Convé valorar la maduresa del grup, per les imatges i les referències."
 },
 {
-  id: "venjanca-oinc", tipus: ["Novel·la"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882155.gif", valors: ["Compassió", "Sentit crític"], titol: "La venjança de l'Oinc", autor: "Tosca Menten i Elly Hees", any: 2023,
+  id: "venjanca-oinc", lletra: ["Lletra d'impremta"], tipus: ["Novel·la"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882155.gif", valors: ["Compassió", "Sentit crític"], titol: "La venjança de l'Oinc", autor: "Tosca Menten i Elly Hees", any: 2023,
   original: {"llengua": "neerlandès"},
   traduccio: {"titol": "La venjança de l'Oinc", "editorial": "Takatuka", "any": 2023, "traductor": "Gustau Raluy"},
   ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
@@ -2697,7 +2698,7 @@ window.LLIBRES = [
   mestre: "Relaciona la crisi d'una família amb la recuperació de l'os bru. Permet investigar un conflicte ambiental real i proper."
 },
 {
-  id: "alexander-von-humboldt-explorador", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841988935.gif", valors: ["Curiositat", "Respecte per la natura"], titol: "Alexander von Humboldt. Explorador de l'inabastable", autor: "Rocío Martínez", any: 2024,
+  id: "alexander-von-humboldt-explorador", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841988935.gif", valors: ["Curiositat", "Respecte per la natura"], titol: "Alexander von Humboldt. Explorador de l'inabastable", autor: "Rocío Martínez", any: 2024,
   original: {},
   traduccio: {"titol": "Alexander von Humboldt. Explorador de l'inabastable", "editorial": "Zahorí de Ideas", "any": 2024},
   ordreLectura: 0.6, mecr: "A2", etapes: ["Primària"], curs: "4t – 6è de primària",
@@ -2706,10 +2707,10 @@ window.LLIBRES = [
   mestre: "Biografia amb grans mapes en aquarel·la. Relaciona ciència i geografia, i mostra la natura com un sistema connectat."
 },
 {
-  id: "tobi-lolness-millimetre-mig", tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841965968.gif", valors: ["Valentia", "Respecte per la natura"], titol: "Tobi Lolness. Un mil·límetre i mig d'heroisme", autor: "Timothée de Fombelle i François Place", any: 2006,
+  id: "tobi-lolness-millimetre-mig", tipus: ["Novel·la"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788419/978841965968.gif", valors: ["Valentia", "Respecte per la natura"], titol: "Tobi Lolness. Un mil·límetre i mig d'heroisme", autor: "Timothée de Fombelle i François Place", any: 2006,
   original: {"titol": "Tobie Lolness", "llengua": "francès"},
   traduccio: {"titol": "Tobi Lolness. Un mil·límetre i mig d'heroisme", "editorial": "Animallibres", "any": 2024},
-  serie: "Tobi Lolness", ordreLectura: 0.5, mecr: "B1", etapes: ["Primària", "ESO"], curs: "5è de primària – 1r d'ESO",
+ordreLectura: 0.5, mecr: "B1", etapes: ["Primària", "ESO"], curs: "5è de primària – 1r d'ESO",
   generes: ["Aventures", "Fantasia"],
   alumne: "En Tobi no arriba als dos mil·límetres i viu en un gran roure. El seu pare guarda un secret, i ara tot el poble el persegueix.",
   mestre: "Aventura amb rerefons ecològic i polític: exili, poder i explotació. L'alternança de temps demana un lector amb una mica d'experiència."
@@ -2808,7 +2809,7 @@ window.LLIBRES = [
   mestre: "Novel·la gràfica sobre classe social, assetjament i amistat, amb un toc fantàstic. Bona per a l'inici de l'ESO."
 },
 {
-  id: "anybody", tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882188.gif", valors: ["Respecte a la diferència", "Identitat"], titol: "Anybody", autor: "Katharina von der Gathen i Anke Kuhl", any: 2024,
+  id: "anybody", lletra: ["Lletra d'impremta"], tipus: ["Llibre de coneixements", "Llibre il·lustrat"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788418/978841882188.gif", valors: ["Respecte a la diferència", "Identitat"], titol: "Anybody", autor: "Katharina von der Gathen i Anke Kuhl", any: 2024,
   original: {"llengua": "alemany"},
   traduccio: {"titol": "Anybody", "editorial": "Takatuka", "any": 2024, "traductor": "Anna Soler Horta"},
   ordreLectura: 0.5, mecr: "B1", etapes: ["Primària", "ESO"], curs: "5è de primària – 1r d'ESO",
@@ -2881,7 +2882,7 @@ window.LLIBRES = [
   mestre: "Reescriptura delicada del mite de Pinotxo, sobre la vellesa, la creació i el comiat. Es poden comparar els dos llibres."
 },
 {
-  id: "memories-bosc-records-frederic", tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841009035.gif", valors: ["Amistat", "Compassió"], titol: "Memòries del bosc. Els records del Frederic Talp", autor: "Mickaël Brun-Arnaud i Sanoe", any: 2022,
+  id: "memories-bosc-records-frederic", lletra: ["Lletra d'impremta"], tipus: ["Novel·la", "Col·lecció de llibres"], portadaURL: "https://static.cegal.es/imagenes/marcadas/9788410/978841009035.gif", valors: ["Amistat", "Compassió"], titol: "Memòries del bosc. Els records del Frederic Talp", autor: "Mickaël Brun-Arnaud i Sanoe", any: 2022,
   original: {"titol": "Mémoires de la forêt. Les souvenirs de Ferdinand Taupe", "llengua": "francès"},
   traduccio: {"titol": "Memòries del bosc. Els records del Frederic Talp", "editorial": "Flamboyant", "any": 2024, "traductor": "Maria Cirera"},
   serie: "Memòries del bosc", ordreLectura: 0.5, mecr: "B1", etapes: ["Primària", "ESO"], curs: "5è de primària – 1r d'ESO",
