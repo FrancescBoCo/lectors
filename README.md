@@ -16,6 +16,8 @@ Cada llibre té un nivell lector orientatiu (MECR), etapa i curs, gèneres, valo
 - *De Robinson Crusoe a Peter Pan* (Vicenç Pagès Jordà, Proa, 2006): 28 clàssics juvenils.
 - Selecció Lectors (primària): 21 lectures per a 3r–6è.
 
+La resta de llibres del catàleg no pertanyen a cap recull i porten només el nivell, l'etapa i el curs orientatius.
+
 ## Publicar amb GitHub Pages
 
 Settings → Pages → Deploy from a branch → `main` / root. El fitxer `CNAME` ja apunta a `lectors.einesobertes.cat`; al DNS cal un registre CNAME de `lectors` cap a `<usuari>.github.io`.

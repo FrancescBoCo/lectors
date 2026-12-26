@@ -310,9 +310,9 @@ footer p{margin:0 0 var(--space-2)}
 <script>
 (function(){
   const NIVELLS = [
-    {codi:"A1", nom:"Inicial", desc:"Textos molt breus i il·lustrats, frases simples, vocabulari quotidià. Lectura acompanyada.", etapa:"Primària (cicle inicial)"},
-    {codi:"A2", nom:"Elemental", desc:"Relats curts o per capítols independents, trama lineal, pocs personatges. Pot haver-hi algun element fantàstic o simbòlic.", etapa:"Primària (cicle superior) – 1r d'ESO"},
-    {codi:"B1", nom:"Llindar", desc:"Novel·les breus amb una trama clara i algun salt temporal o canvi de punt de vista. Cal poc context previ.", etapa:"1r – 3r d'ESO"},
+    {codi:"A1", nom:"Inicial", desc:"Textos molt breus i il·lustrats, frases simples, vocabulari quotidià. Lectura acompanyada.", etapa:"Primària (cicle inicial i inici de cicle mitjà)"},
+    {codi:"A2", nom:"Elemental", desc:"Relats curts o per capítols independents, trama lineal, pocs personatges. Pot haver-hi algun element fantàstic o simbòlic.", etapa:"Primària (cicle mitjà i superior) – 1r d'ESO"},
+    {codi:"B1", nom:"Llindar", desc:"Novel·les breus amb una trama clara i algun salt temporal o canvi de punt de vista. Cal poc context previ.", etapa:"Final de primària – 3r d'ESO"},
     {codi:"B2", nom:"Avançat", desc:"Novel·les de llargada mitjana, vocabulari específic (mar, guerra, època) i temes que demanen interpretació.", etapa:"3r – 4t d'ESO"},
     {codi:"C1", nom:"Domini operatiu", desc:"Obres llargues o estructurades de manera complexa (cartes, diaris, monòleg interior), amb context històric necessari.", etapa:"4t d'ESO – batxillerat"},
     {codi:"C2", nom:"Mestria", desc:"Clàssics exigents: ironia, digressions, densitat d'estil i lectures en diversos plans.", etapa:"Batxillerat"}
@@ -328,7 +328,8 @@ footer p{margin:0 0 var(--space-2)}
   // Portades: imatge pròpia (portada o portades/<id>.jpg); si no n'hi ha, portada generada
   const COLORS = {"Aventures":"#008573","Fantasia":"#953ea3","Ciència-ficció":"#107d98","Terror":"#ca244d","Detectivesca":"#71624b",
     "Històrica":"#a07553","Novel·la de formació":"#2a7e3b","Natura i animals":"#208368","Bèl·lica":"#957468","Western":"#d13415",
-    "Sentimental":"#cb1d63","Llegenda":"#6550b9","Contes":"#5753c6","Fantàstic":"#3a5bc7","Humor":"#3a5bc7"};
+    "Sentimental":"#cb1d63","Llegenda":"#6550b9","Contes":"#5753c6","Fantàstic":"#3a5bc7","Humor":"#3a5bc7",
+    "Vida quotidiana":"#a35829","Poesia":"#c2298a","Coneixements":"#0d74ce","Llibre joc":"#8145b5","Sense paraules":"#60646c"};
   const coverGen = l => `<div class="cover-gen" style="--c:${COLORS[l.generes[0]]||"#3a5bc7"}" aria-hidden="true"><b>${esc(l.titol)}</b><i>${esc(l.autor)}</i></div>`;
   // Ordre: portada pròpia indicada, fitxer local portades/<id>.jpg, imatge a internet; si cap no carrega, queda la generada
   const coverSrcs = l => [l.portada, "portades/"+l.id+".jpg", l.portadaURL].filter(Boolean);
@@ -347,7 +348,7 @@ footer p{margin:0 0 var(--space-2)}
   NIVELLS.forEach(n=>chip($("#f-mecr"), n.codi, n.codi, st.mecr));
   ETAPES.forEach(e=>chip($("#f-etapa"), e, e, st.etapa));
   const LLETRES = ["Lletra lligada","Lletra de pal","Lletra d'impremta"];
-  const TIPUS = ["Conte il·lustrat","Llibre il·lustrat","Recull de contes","Novel·la","Còmic","Novel·la gràfica","Col·lecció de llibres"];
+  const TIPUS = ["Conte il·lustrat","Llibre il·lustrat","Recull de contes","Poesia","Llibre de coneixements","Novel·la","Còmic","Novel·la gràfica","Col·lecció de llibres"];
   const chipsAmbRecompte = (cont, vals, camp, set) => vals.forEach(v=>{ const n=llibres.filter(l=>(l[camp]||[]).includes(v)).length; const b=chip(cont, v, v+" ("+n+")", set); if(!n){ b.disabled=true; b.title="Encara no hi ha cap llibre d'aquest tipus"; } });
   chipsAmbRecompte($("#f-lletra"), LLETRES, "lletra", st.lletra);
   chipsAmbRecompte($("#f-tipus"), TIPUS, "tipus", st.tipus);
@@ -449,9 +450,9 @@ footer p{margin:0 0 var(--space-2)}
       ((l.tipus||[]).length ? `<dt>Tipus de llibre</dt><dd>${l.tipus.map(esc).join(" · ")}</dd>` : "")+
       (l.serie ? `<dt>Col·lecció</dt><dd>${esc(l.serie)}</dd>` : "")+
       (l.edicio ? `<dt>Edició</dt><dd><em>${esc(l.edicio.titol)}</em>, ${esc(l.edicio.editorial)}, ${esc(l.edicio.any)}${l.edicio.detalls?`. ${esc(l.edicio.detalls)}`:""}</dd>` : "")+
-      (l.original ? `<dt>Títol original</dt><dd><em>${esc(l.original.titol)}</em> (${esc(l.original.llengua)})</dd>` : `<dt>Llengua original</dt><dd>català</dd>`)+
-      (l.original ? `<dt>Edició en català</dt><dd>${l.traduccio ? `<em>${esc(l.traduccio.titol)}</em>, ${esc(l.traduccio.editorial)}, ${esc(l.traduccio.any)}${l.traduccio.traductor?`. Traducció de ${esc(l.traduccio.traductor)}`:""}${l.traduccio.des && l.traduccio.des!==l.original.llengua?` (traduïda ${/^[aeiouàèéíòóú]/i.test(l.traduccio.des)?"de l'":"del "}${esc(l.traduccio.des)})`:""}` : "No trobada"}${l.notaTraduccio?`<br><span class="hint">${esc(l.notaTraduccio)}</span>`:""}</dd>` : "")+
-      `<dt>Itinerari</dt><dd>${esc(l.ordreLectura)} de ${llibres.filter(x=>x.recull===l.recull).length}</dd>`+
+      (!l.original ? `<dt>Llengua original</dt><dd>català</dd>` : l.original.titol ? `<dt>Títol original</dt><dd><em>${esc(l.original.titol)}</em> (${esc(l.original.llengua)})</dd>` : l.original.llengua ? `<dt>Llengua original</dt><dd>${esc(l.original.llengua)}</dd>` : "")+
+      (l.original && l.traduccio!==undefined ? `<dt>Edició en català</dt><dd>${l.traduccio ? `<em>${esc(l.traduccio.titol)}</em>, ${esc(l.traduccio.editorial)}, ${esc(l.traduccio.any)}${l.traduccio.traductor?`. Traducció de ${esc(l.traduccio.traductor)}`:""}${l.traduccio.des && l.traduccio.des!==l.original.llengua?` (traduïda ${/^[aeiouàèéíòóú]/i.test(l.traduccio.des)?"de l'":"del "}${esc(l.traduccio.des)})`:""}` : "No trobada"}${l.notaTraduccio?`<br><span class="hint">${esc(l.notaTraduccio)}</span>`:""}</dd>` : "")+
+      (rc ? `<dt>Itinerari</dt><dd>${esc(l.ordreLectura)} de ${llibres.filter(x=>x.recull===l.recull).length}</dd>` : "")+
       (rc?`<dt>Recull</dt><dd>${rc.url?`<a href="${esc(rc.url)}" target="_blank" rel="noopener"><em>${esc(rc.nom)}</em></a>, ${esc(rc.autor)}`:`<em>${esc(rc.nom)}</em>`}</dd>`:"");
     selTab("alumne");
     history.replaceState(null,"","#"+l.id);
